@@ -1,5 +1,3 @@
-## Feedback
-
 ### Sander S.:
 
 _Oh, cool. The code is nice and clean – of all who have sent theirs, this is the most readable. Nice!_
